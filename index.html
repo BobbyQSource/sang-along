@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Sang-along</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="brand">Sang<span>-</span>along</div>
+
+    <form id="form">
+      <input
+        type="text"
+        id="search"
+        aria-label="Search artist or song"
+        placeholder="Search an artist or song..."
+        autocomplete="off"
+      />
+      <button type="submit">Search</button>
+    </form>
+  </header>
+
+  <main>
+    <div id="result" class="container">
+      <div class="empty-state">
+        <div class="music-icon">♫</div>
+        <h2>Find your next sang-along.</h2>
+        <p>Search for a song to sang.</p>
+      </div>
+    </div>
+
+    <div id="more" class="container centered"></div>
+
+    <section id="karaoke" class="container" hidden>
+
+      <div class="karaoke-header">
+        <button id="back" class="secondary">← Results</button>
+        <span class="mode-label">KARAOKE MODE</span>
+        <button id="fullscreen" class="secondary">⛶</button>
+      </div>
+
+      <div class="song-info">
+        <h2 id="song-title"></h2>
+        <p id="artist-name"></p>
+      </div>
+
+      <div id="lyrics-window" tabindex="0">
+        <div id="lyrics-text"></div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress"></div>
+      </div>
+
+      <div class="playback-controls">
+        <button id="restart" aria-label="Restart lyrics">↺</button>
+        <button id="play" aria-label="Start scrolling">▶</button>
+      </div>
+
+      <div class="settings">
+        <label for="speed">Scroll speed</label>
+        <select id="speed">
+          <option value="15">Slow</option>
+          <option value="30" selected>Normal</option>
+          <option value="60">Fast</option>
+          <option value="90">Very fast</option>
+        </select>
+
+        <div class="text-controls">
+          <span>Text size</span>
+          <button id="smaller">A−</button>
+          <button id="larger">A+</button>
+        </div>
+      </div>
+
+      <p class="karaoke-note">
+        You Song. You Sing. You Sang.
+      </p>
+
+    </section>
+  </main>
+
+  <footer>
+    Dang! You Sang!
+  </footer>
+
+</body>
+</html>
